@@ -1,0 +1,144 @@
+{
+ "_note": "Research 18. okt 2026 (9M-rapport 18. aug 2026; årsregnskab 2025/26 kommer i nov.). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "roic_term": 0.15,
+ "margin_nu": 0.264,
+ "g_forloeb": [
+  0.03,
+  0.045,
+  0.055,
+  0.06,
+  0.06,
+  0.05,
+  0.045,
+  0.04,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.264,
+  0.262,
+  0.265,
+  0.268,
+  0.27,
+  0.27,
+  0.27,
+  0.27,
+  0.27,
+  0.27
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.03,
+   0.025,
+   0.03,
+   0.035,
+   0.035,
+   0.03,
+   0.03,
+   0.025,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.262,
+   0.25,
+   0.245,
+   0.24,
+   0.24,
+   0.24,
+   0.24,
+   0.24,
+   0.24,
+   0.24
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.03,
+   0.065,
+   0.075,
+   0.075,
+   0.07,
+   0.06,
+   0.05,
+   0.04,
+   0.035,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.265,
+   0.27,
+   0.28,
+   0.285,
+   0.29,
+   0.29,
+   0.29,
+   0.29,
+   0.29,
+   0.29
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Coloplast guidance 2025/26 (uændret 18. aug.)",
+   "aar1": 0.03,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "organisk vækst 5-6 %, rapporteret vækst i DKK ca. 3 % (valuta -2 til -3 point); EBIT-vækst i faste kurser ca. 5 %; ingen absolut marginguidance"
+  },
+  {
+   "kilde": "Coloplast 9M 2025/26",
+   "aar1": 0.06,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 21.482 mio. DKK (+3 % rapporteret, +6 % organisk); Ostomy +5 %, Continence +7 %, Voice +7 %, Interventional Urology +8 %, Wound & Tissue Repair +2 %; Q3 organisk +6 %"
+  },
+  {
+   "kilde": "Kerecis (nedskrivning april 2026)",
+   "aar1": 0.0,
+   "aar2": 0.1,
+   "type": "FAKTA",
+   "kommentar": "2025/26 organisk vækst ca. 0 % (før ca. 25 %, så ca. 10 %) og EBIT-margin ca. 0 % pga. ændring i Medicare-godtgørelse; nedskrivning 3,0 mia. DKK; værdisætningen antager ca. 10 % årlig vækst fra 2026/27; Q3 organisk -6 %"
+  },
+  {
+   "kilde": "Impact4-strategien (sept. 2025)",
+   "aar1": 0.075,
+   "aar2": null,
+   "type": "selskabets egen ambition",
+   "kommentar": "organisk vækst 7-8 % (5-års CAGR), EBIT-vækst mindst som omsætningen, ROIC over 20 % i 2029/30; ingen marginmål. Tallet er midten, men de seneste år har ligget på 5-6 %"
+  },
+  {
+   "kilde": "Bernstein (maj 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "sænkede kursmål efter nedjustering af 2025/26 og peger på kortsigtede risici; jeg har ikke kunnet læse selve rapporten"
+  },
+  {
+   "kilde": "Aktiekurs og stemning (15. okt. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA (Börse Express, usikker dato)",
+   "kommentar": "ca. 60,6 EUR, ca. -22 % på ét år; ny CEO Gavin Wood siden 1. maj 2026; ingen analytikerkursmål fundet"
+  }
+ ],
+ "vaekst_konklusion": "2025/26 er næsten afgjort: 9M er +3 % i DKK og +6 % organisk, så jeg bruger +3 %. For 2026/27 findes ingen guidance (kommer med regnskabet i november). Ledelsens ambition er 7-8 % organisk, men virksomheden har leveret 5-6 % i år, og Kerecis trækker stadig ned. Jeg bruger derfor +4,5 % i DKK i 2026/27 (ca. 5,5 % organisk minus valuta), stigende til 6 % i 2028-29 hvis Kerecis stabiliseres og Interventional Urology og Continence fortsætter, og aftrappende derefter. Kilderne er enige om, at kerneforretningen vokser stabilt 5-7 %, men uenige om hvor hurtigt Kerecis og USA kommer tilbage.",
+ "begrundelse": [
+  "FAKTA: 9M EBIT før særlige poster 5.599 mio. DKK (26 % margin mod 27 % sidste år); valuta kostede ca. 90 basispoint og Kerecis ca. 50. Bruttomargin 67 % (68 %). Fri pengestrøm i procent af omsætning 20 % (16 %).",
+  "SKØN (min beregning): EBIT-margin ca. 26,4 % i 2025/26 (9M-marginen holdt frem; Q4 sidste år var 1.952 mio.). Det er mit tal, ikke selskabets, da der ikke gives marginguidance. Jeg har sat det som 'margin_nu', så nedskrivningen på 3 mia. ikke trækker driftsresultatet ned (den er en regnskabsmæssig særlig post uden kontanteffekt).",
+  "SKØN: Marginen er ca. 26-27 % hele vejen. Bear 24 % (prispres, Kerecis uden bund, valuta), bull 29 % (Kerecis over nul igen, skalafordele). Selskabet siger, at EBIT vokser mindst som omsætningen, hvilket peger på en stabil til stigende margin.",
+  "FAKTA: Nettogæld 22,99 mia. DKK (2,6 gange EBITDA), op fra 21,69 mia. i september. Målet er 1,5 gange mod 2029/30. Ingen aktietilbagekøb er annonceret; udbyttemål 60-80 % af overskuddet. Gælden er høj og fylder meget i egenkapitalværdien; modellen henter selv gæld fra seneste kvartal.",
+  "FAKTA: USA/Medicare foreslår uændret takst for hudsubstitutter i 2027 (127 USD/cm2), som Coloplast venter er neutralt for Kerecis. Told ventes uvæsentlig. Intibia-lanceringen i USA er skudt til begyndelsen af 2027/28.",
+  "BEMÆRK: Regnskabsåret slutter 30. september. Yahoos nyeste årsregnskab er 2024/25, så 'år 1' i modellen er 2025/26 (næsten afgjort), 'år 2' er 2026/27.",
+  "BEMÆRK: Risikofri rente for DKK er sat til standard 3 %. Beta, WACC og skat beregnes af modellen (selskabets skatteprocent er ca. 22 %).",
+  "BEMÆRK: Jeg fandt ikke 2025/26-konsensus for 2026/27, analytikerkursmål eller aktiekursen fra en pålidelig kilde (Börse Express-siden er selvmodsigende). Kursen hentes af programmet fra Yahoo."
+ ],
+ "kilder": [
+  "Coloplast 9M-rapport 2025/26: https://www.coloplast.com/contentassets/9bed9a86070d456e91c4552e7a479f16/07_2026_9m_2025_26_earnings_release.pdf",
+  "Inderes, 9M-rapporten (18. aug. 2026): https://www.inderes.dk/releases/coloplast-as-interim-financial-report-9m-202526",
+  "GlobeNewswire, nedjustering og Kerecis-nedskrivning (23. apr. 2026): https://www.globenewswire.com/news-release/2026/04/23/3280301/0/en/coloplast-a-s-coloplast-revises-financial-guidance-for-fy-2025-26-to-reflect-reduced-growth-outlook-for-kerecis.html",
+  "Coloplast Impact4 (sept. 2025): https://www.biospace.com/press-releases/coloplast-a-s-coloplast-presents-new-5-year-strategy-impact4",
+  "Bernstein om Coloplast (14. maj 2026): https://www.placera.se/telegram/coloplast-bernstein-coloplast-s-fy26-outlook-cut-to-mitigate-near-term-risks-price-target-down-20260514",
+  "Börse Express (kursdata og CEO): https://www.boerse-express.com/news/articles/coloplast-aktie-strategischer-umbruch-874712"
+ ]
+}

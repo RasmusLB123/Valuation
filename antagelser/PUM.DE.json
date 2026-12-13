@@ -1,0 +1,146 @@
+{
+ "_note": "Research 18. okt 2026 (Puma Q2 2026 offentliggjort 31. juli; Q3 kommer senere). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "roic_term": 0.1,
+ "g_forloeb": [
+  -0.06,
+  0.02,
+  0.05,
+  0.05,
+  0.045,
+  0.04,
+  0.035,
+  0.03,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  -0.014,
+  0.025,
+  0.045,
+  0.06,
+  0.065,
+  0.07,
+  0.07,
+  0.07,
+  0.07,
+  0.07
+ ],
+ "bear": {
+  "g_forloeb": [
+   -0.09,
+   -0.02,
+   0.01,
+   0.02,
+   0.02,
+   0.02,
+   0.02,
+   0.02,
+   0.02,
+   0.02
+  ],
+  "margin_forloeb": [
+   -0.03,
+   0.0,
+   0.015,
+   0.03,
+   0.035,
+   0.04,
+   0.04,
+   0.04,
+   0.04,
+   0.04
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   -0.04,
+   0.05,
+   0.08,
+   0.07,
+   0.06,
+   0.05,
+   0.04,
+   0.035,
+   0.03,
+   0.03
+  ],
+  "margin_forloeb": [
+   -0.005,
+   0.04,
+   0.065,
+   0.08,
+   0.085,
+   0.09,
+   0.09,
+   0.09,
+   0.09,
+   0.09
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Puma guidance 2026",
+   "aar1": -0.04,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning falder 'lavt til midt énciffet' i faste kurser (tallet viser ca. midten); driftsresultat -50 til -150 mio. EUR; udbytte aflyst; 2026 kaldes 'overgangsår' i en treårs plan"
+  },
+  {
+   "kilde": "Puma første halvår 2026",
+   "aar1": -0.052,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "H1 3,55 mia. EUR (-5,2 % i faste kurser); Q1 -1 %, Q2 -9,4 % (1,69 mia.); engros -14 %, egne kanaler +0,4 %; EMEA -12,9 %, Nordamerika -16,7 %, Greater China +0,9 %, Asien-Stillehavet +8,6 %"
+  },
+  {
+   "kilde": "Puma 2025 (faktisk)",
+   "aar1": -0.081,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "7,29 mia. EUR (-8,1 % i faste kurser); driftsresultat -357 mio. EUR (justeret -166 mio.) mod +549 mio. i 2024; nettogæld steg til 1,06 mia. EUR"
+  },
+  {
+   "kilde": "Puma Q2: balance og resultat",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "Q2 driftsresultat -53 mio. (mod -109 mio.); lager -15,3 % til 1,8 mia.; frit cashflow 329 mio.; nettogæld ca. 1,1 mia.; bruttomargin 48,0 % (+1,8 point)"
+  },
+  {
+   "kilde": "Ledelsen: 2027",
+   "aar1": null,
+   "aar2": 0.02,
+   "type": "selskabets egen forventning",
+   "kommentar": "tilbage til vækst fra 2027; mål om at blive top-3 sportsmærke; 900 stillinger skæres i 2026; ingen tal for 2027"
+  },
+  {
+   "kilde": "Anta (kinesisk ejer, jan. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "Anta købte ca. 29 % af aktierne; kinesiske engrospartnere er blevet mere forsigtige (forsinker butiksombygninger)"
+  },
+  {
+   "kilde": "Citigroup (2. okt. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "adidas og Puma kan tage markedsandele fra Nike; Puma sælger billigere end adidas og er mere udsat, hvis forbrugerne strammer ind"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten afgjort: H1 -5,2 %, Q2 -9,4 % og ledelsen venter en bedring i H2, men stadig negativ vækst. Jeg bruger -6 % i EUR (valutaeffekt trækker ned). For 2027 er der kun ledelsens løfte om tilbage til vækst; jeg lægger +2 %, ikke mere, fordi engros falder, Nordamerika og Europa er svage, og Pumas kunder er mere prisfølsomme. Fra 2028 forudsætter jeg normal branchevækst (+5 %) og en margin, der stiger mod 7 % (2024: 6 %, fra regnskabet).",
+ "begrundelse": [
+  "FAKTA: Det er den svageste af de tre: tab i 2025, forventet tab i 2026, nettogæld ca. 1,1 mia. EUR og aflyst udbytte. Resultatet afhænger af, at en vending lykkes; modellen kan derfor give meget forskellige værdier mellem bear og bull.",
+  "SKØN: Driftsmargin -1,4 % i 2026 (midten af -50 til -150 mio. på ca. 6,85 mia. omsætning), derefter +2,5 %, +4,5 % og ca. 7 % fra 2031. Historisk lå justeret margin omkring 6-8 % (2024: 549 mio. på ca. 8,8 mia. EUR, fra tidligere kilde). Bear 4 %, bull 9 %.",
+  "FAKTA: Puma har kendte svagheder: Speedcat-linjen skuffede, færre kollektioner skal gøre mærket skarpere, og lagrene er skåret med 15 %.",
+  "BEMÆRK: Med stor nettogæld og lav indtjening er egenkapitalværdien meget følsom over for små ændringer; følsomhedstabellerne i rapporten er vigtigere end ét tal.",
+  "BEMÆRK: Risikofri rente sat til standard 3 % (euro). Beta, WACC og skat beregnes af modellen. Multipler giver ikke mening, når driftsresultatet er negativt; læs dem med forsigtighed."
+ ],
+ "kilder": [
+  "The Industry, Puma 2025 og 2026-guidance: https://www.theindustry.fashion/puma-positions-2026-as-transition-year-amid-continued-losses/",
+  "HL, Puma venter endnu et tab og aflyser udbytte (26. feb. 2026): https://www.hl.co.uk/news/puma-expects-another-loss-and-cancels-dividend-in-turnaround-drive",
+  "MarketBeat, Puma Q2 2026 (31. juli 2026): https://www.marketbeat.com/instant-alerts/puma-q2-earnings-call-highlights-2026-07-31/",
+  "The Industry, Puma Q2 2026: https://www.theindustry.fashion/puma-q2-sales-decline-narrowing-losses-2026/",
+  "Der Aktionär, Nike og adidas/Puma (2. okt. 2026): https://www.deraktionaer.de/nachricht/aktien-im-fokus-2-nike-droht-13-jahres-tief-wegen-schwacher-geschaefte-555765.html"
+ ]
+}

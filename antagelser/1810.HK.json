@@ -1,0 +1,149 @@
+{
+ "_note": "Research 18. okt 2026 (Xiaomi Q2 2026 offentliggjort 18-19. aug). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "rf_us": true,
+ "g_forloeb": [
+  -0.045,
+  0.1,
+  0.12,
+  0.1,
+  0.08,
+  0.06,
+  0.05,
+  0.04,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.055,
+  0.065,
+  0.075,
+  0.08,
+  0.08,
+  0.078,
+  0.077,
+  0.076,
+  0.075,
+  0.075
+ ],
+ "bear": {
+  "g_forloeb": [
+   -0.08,
+   0.0,
+   0.04,
+   0.04,
+   0.03,
+   0.03,
+   0.03,
+   0.025,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.045,
+   0.045,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   -0.02,
+   0.2,
+   0.2,
+   0.15,
+   0.12,
+   0.09,
+   0.07,
+   0.05,
+   0.04,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.06,
+   0.08,
+   0.095,
+   0.1,
+   0.1,
+   0.095,
+   0.09,
+   0.09,
+   0.085,
+   0.085
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Xiaomi 2025 (faktisk)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 457,3 mia. RMB; EV/AI-segment 106,1 mia. (+224 %) med første årlige driftsoverskud (0,9 mia.); 411.082 biler leveret, snit-pris ca. 251.000 RMB"
+  },
+  {
+   "kilde": "Første halvår 2026 (faktisk)",
+   "aar1": -0.085,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "Q1 99,1 mia. (-10,9 %), Q2 108,9 mia. (-6,1 %); justeret nettoresultat 6,07 og 6,22 mia., begge ca. -43 % år/år. Min beregning af H1: ca. 208 mia. mod ca. 227 mia. i 2025"
+  },
+  {
+   "kilde": "DBS (28. maj 2026)",
+   "aar1": 0.034,
+   "aar2": 0.225,
+   "type": "analytiker (før Q2)",
+   "kommentar": "2026: 472,9 mia. RMB (+3,4 %), 2027: 579,1 mia. (+22,5 %); mål 43 HKD (sænket fra 54), 30 x P/E 2026; skåret indtjening 8-9 %"
+  },
+  {
+   "kilde": "Ledelsens mål: 550.000 biler i 2026",
+   "aar1": null,
+   "aar2": null,
+   "type": "selskabets egen forventning",
+   "kommentar": "H1 ca. 185.000 (Q1 80.856; Q2 104.199). Kræver ca. 365.000 i H2, altså ca. en fordobling af tempoet; juli var 31.267. Min vurdering: ca. 430.000-450.000 er mere realistisk"
+  },
+  {
+   "kilde": "Smartphones",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "Q2: omsætning 42,1 mia. (-7,5 %), leverancer 31,2 mio. (-26 %), bruttomargin 8,5 % (11,5 % året før); mere end halvdelen af salget under 200 USD. Ledelsen siger, at hukommelsespriserne stiger langsommere, og at det værste er overstået"
+  },
+  {
+   "kilde": "Hukommelsespriser (TrendForce/Micron-kilder)",
+   "aar1": null,
+   "aar2": null,
+   "type": "branchesynspunkt",
+   "kommentar": "DRAM og NAND steg mindst 55 % i Q2; DBS' eneste anførte risiko er længere prisopgang. Samme faktor, der løfter Micron, presser Xiaomi"
+  },
+  {
+   "kilde": "Udlandet",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "EV-salg i Europa tidligst H2 2027 (ledelsen, Reuters); mere end 766 mio. månedlige brugere og 1,16 mia. forbundne enheder"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten afgjort af et svagt første halvår (omsætning ca. -8,5 %). Jeg regner med -4,5 % for hele året: bilerne vokser, men ikke nok til målet på 550.000, og telefoner og IoT er svage. Fra 2027 hviler væksten på nye bilmodeller, udlandssalg fra H2 2027 og aftagende hukommelsespriser. Jeg lander på +10 % til +12 %, langt under DBS' +22,5 %, som blev skrevet før de to svage kvartaler. Marginen er lav (ca. 5,5 %) og stiger kun langsomt mod 7,5-8 %.",
+ "begrundelse": [
+  "FAKTA: Q2 2026 bruttomargin 19,8 %, justeret nettoresultat 6,22 mia. RMB (analytikerne ventede 6,6 mia.), tredje kvartal i træk med faldende resultat. EV-omsætning 23,9 mia. RMB (+15,9 %), 23 % af koncernen mod 18 % året før.",
+  "SKØN: Driftsmarginen (EBIT) er min egen beregning ud fra justeret nettoresultat, skat og renteindtægter: ca. 5,5-6 % i 2026 mod ca. 8-9 % i 2025. Jeg har ikke fundet Xiaomis egen driftsmargin for 2026; tjek tallet i regnskabet.",
+  "SKØN: Margin stiger til ca. 8 % i 2029, når bilmarginerne normaliseres (2025 EV/AI-segment: bruttomargin 24,3 %, op 5,8 point) og hukommelsesomkostningerne aftager, og falder derefter svagt til 7,5 %. Bear forudsætter vedvarende dyre komponenter og prisbrud i kinesiske elbiler; bull forudsætter, at 2027-vækstmålene på ca. +20 % nås.",
+  "FAKTA: Finansdirektør Alain Lam siger, at Xiaomi 'ikke har travlt' med at tjene penge på AI-investeringerne, så de belaster resultatet i en periode. Nettokontanter bruger modellen fra Yahoos regnskab; jeg har ikke selv kontrolleret dem.",
+  "BEMÆRK: Regnskabet er i RMB, aktien handles i HKD. Modellen omregner med live-kurs fra Yahoo. Risikofri rente er den amerikanske, fordi HKD er bundet til USD, men pengestrømmene er i RMB, så det er en forenkling.",
+  "BEMÆRK: Analytikernes konsensus fra Yahoo kan være forældet for 2027 (flere analytikere har sænket tal siden maj). Mine egne forløb overstyrer den.",
+  "BEMÆRK: Beta, WACC og skat beregnes af modellen. Multipler mod peers er upålidelige for et selskab i så stort et skifte (telefoner til biler)."
+ ],
+ "kilder": [
+  "TNW, Xiaomi Q2 2026 (19. aug. 2026): https://thenextweb.com/news/xiaomi-q2-2026-earnings-memory-crunch",
+  "FXCM, Xiaomi Q2 2026 (18. aug. 2026): https://www.fxcm.com/eu/insights/xiaomi-struggles-deepen-in-q2-2026-but-evs-remain-a-bright-spot/",
+  "Caixin, Xiaomi Q1 2026: https://www.caixinglobal.com/2026-05-27/tech-brief-may-27-xiaomis-first-quarter-profit-drops-43-102448280.html",
+  "CnEVPost, Xiaomi EV/AI 2025: https://cnevpost.com/2026/03/24/xiaomi-ev-and-ai-unit-posts-1st-annual-profit/",
+  "Gasgoo, Xiaomi EV Q2 2026: https://autonews.gasgoo.com/articles/news/xiaomis-ev-business-generates-239-billion-yuan-in-revenue-in-q2-2026-2090683982835630080",
+  "DBS Group Research, Xiaomi (28. maj 2026): https://www.dbs.com/insightsdirect/api/s3/dbs-buffer/article_attachment/20260528/18-16-35_Xiaomi%20Corp_28-May-2026_HK_CU.pdf"
+ ]
+}

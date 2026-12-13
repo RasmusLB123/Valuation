@@ -1,0 +1,172 @@
+{
+ "_note": "Research 21. okt 2026 (Q1 FY27-rapport kommer 28. okt. efter lukketid). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "s2c": 0.85,
+ "roic_term": 0.22,
+ "g_term": 0.03,
+ "skat": 0.2,
+ "peers": [
+  "GOOGL",
+  "AMZN",
+  "AAPL",
+  "META",
+  "ORCL"
+ ],
+ "g_forloeb": [
+  0.155,
+  0.14,
+  0.125,
+  0.11,
+  0.095,
+  0.08,
+  0.065,
+  0.05,
+  0.04,
+  0.03
+ ],
+ "margin_forloeb": [
+  0.46,
+  0.452,
+  0.447,
+  0.445,
+  0.445,
+  0.44,
+  0.44,
+  0.44,
+  0.44,
+  0.44
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.14,
+   0.1,
+   0.07,
+   0.05,
+   0.04,
+   0.035,
+   0.03,
+   0.03,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.45,
+   0.42,
+   0.4,
+   0.38,
+   0.37,
+   0.37,
+   0.37,
+   0.37,
+   0.37,
+   0.37
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.17,
+   0.17,
+   0.15,
+   0.13,
+   0.11,
+   0.09,
+   0.07,
+   0.055,
+   0.04,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.465,
+   0.465,
+   0.465,
+   0.465,
+   0.465,
+   0.46,
+   0.46,
+   0.46,
+   0.46,
+   0.46
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Microsofts guidance Q1 FY27 (kvartal til sept. 2026)",
+   "aar1": 0.165,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 89,85-90,95 mia. USD (+16-17 %); Azure ca. +45 % i faste kurser; Intelligent Cloud +33-34 %; Productivity +11-12 %"
+  },
+  {
+   "kilde": "Microsofts guidance hele FY27 (juli 2026–juni 2027)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "'endnu et år med tocifret vækst i omsætning og driftsresultat'; driftsmargin ned med under 1 point; skat ca. 20 %; Windows OEM/enheder ned i høje tyverne procent (høj teens)"
+  },
+  {
+   "kilde": "Faktisk FY26 (til juni 2026)",
+   "aar1": 0.18,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning ca. 331,8 mia. USD (+18 %); Microsoft Cloud 214 mia. (+27 %); Azure over 100 mia. (+41 %); driftsresultat over 155 mia. (+21 %), dvs. margin ca. 47 %"
+  },
+  {
+   "kilde": "Q4 FY26",
+   "aar1": 0.18,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 90,0 mia. (+18 %); Azure +43 %; bruttomargin 67 % (faldende); fri pengestrøm 19,6 mia. (-23 %); investeringer 41 mia. inkl. 5,6 mia. finansiel leasing"
+  },
+  {
+   "kilde": "Ordrebeholdning (commercial RPO)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA + investorskøn",
+   "kommentar": "678 mia. USD (+84 %); uden OpenAI +25 %; OpenAI anslås til ca. 218 mia. (32 %), men tallet er ikke oplyst af Microsoft"
+  },
+  {
+   "kilde": "Copilot",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "over 30 mio. betalende pladser i M365 Copilot; nettotilgang mere end fordoblet kvartal til kvartal"
+  },
+  {
+   "kilde": "Analytikere (Stockanalysis, 21. okt.)",
+   "aar1": null,
+   "aar2": null,
+   "type": "aggregator",
+   "kommentar": "konsensus 'Strong Buy' (56 analytikere), gennemsnitligt kursmål ca. 599 USD (ca. 13 % over kursen); fremadrettet P/E ca. 27"
+  },
+  {
+   "kilde": "Morningstar (Romanoff, 31. juli)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "kalder investeringsplanen 'ikke kontroversiel' og siger, at Microsoft har 'trådt nålen' med investeringerne, men at accelererende investeringer er et tveægget sværd"
+  }
+ ],
+ "vaekst_konklusion": "FY27 er næsten afgjort af guidance: Q1 er guidet til +16-17 % og Azure +45 %, så jeg bruger +15,5 % (lidt under Q1 for at afspejle valuta og at Windows/enheder falder). Derefter aftager væksten gradvist, fordi loven om store tal virker (hvert år skal der tilføjes flere milliarder) og fordi en tredjedel af ordrebeholdningen kommer fra én kunde (OpenAI). Kilderne er enige om, at kerneforretningen (Azure, M365) vokser stærkt de næste 2-3 år, men uenige om, hvor længe efterspørgslen holder, og om investeringerne på ca. 175 mia. USD (kalenderåret 2026) giver tilstrækkeligt afkast. Mit Base-scenarie antager vækst over 10 % til og med FY31, mens Bear lader væksten falde mod 3-5 % fra FY30 og Bull holder over 13 % til FY30.",
+ "begrundelse": [
+  "FAKTA: FY26 omsætning ca. 331,8 mia. USD, driftsresultat over 155 mia. (margin ca. 47 %), aktier 7,43 mia., markedsværdi ca. 3,95 bio. USD, kurs 531,87 USD (20. okt.), nettogæld ca. 52 mia. inkl. leasing, gæld 128,8 mia.",
+  "FAKTA: Investeringer i Q4 41 mia. USD; Q1 FY27 ventes over 50 mia.; kalenderåret 2026 ca. 175 mia. (før ca. 190 mia. – nedgangen skyldes en regnskabsændring, ikke lavere forbrug: nye datacenter-leasing klassificeres som operationel i stedet for finansiel, og levetiden er forlænget fra 15 til 25 år). Leasing for 329 mia. USD er underskrevet, men ikke startet.",
+  "FAKTA: Fri pengestrøm yield ca. 1,7 % (Stockanalysis) svarer til ca. 67 mia. USD; Q4 var 19,6 mia. (-23 %). Der er udbetalt over 43 mia. til aktionærerne i FY26 (udbytte + tilbagekøb).",
+  "SKØN: Omsætning pr. investeret krone (s2c) 0,85: hver ny dollar omsætning kræver ca. 1,2 dollar i netto-investering. Jeg har kalibreret den til, at NOPAT (ca. 124 mia.) minus vækstinvesteringer giver en fri pengestrøm i nærheden af de ca. 67 mia. USD, der er den faktiske. Det er det vigtigste enkeltskøn i værdiansættelsen.",
+  "SKØN: EBIT-margin 46 % i FY27 (guidance: ned under 1 point fra ca. 47 %), derefter ned mod 44 %, fordi afskrivningerne på datacentrene stiger kraftigt og bruttomarginen allerede falder. Bear 37 % (afskrivninger løber fra indtægterne), bull 46,5 % (høj udnyttelse og prismagt).",
+  "SKØN: Langsigtet vækst 3 % og afkast på ny kapital (ROIC) 22 %; nuværende ROIC er ca. 26 % (Stockanalysis).",
+  "SKØN: Skatten 20 % (guidance for FY27: ca. 20 %).",
+  "BEMÆRK: OpenAI er en koncentrationsrisiko. Microsoft ejer ca. 27 % af OpenAI (aftalen fra okt. 2025), men aktiens værdi i modellen er ikke lagt oveni; ejerandelen ligger uden for DCF'en og er en mulig opside, hvis OpenAI klarer sig, og en nedside, hvis ikke.",
+  "BEMÆRK: Tal om investeringer i flere nyhedsartikler er modstridende (nogle skriver 255-260 mia. for FY27). Hood har kun sagt, at FY27 vokser, og at kalenderåret 2026 er ca. 175 mia. Jeg har brugt Hoods egne ord.",
+  "BEMÆRK: Q1 FY27-regnskabet kommer 28. oktober efter lukketid. Aktien steg 15,5 % efter sidste regnskab, så markedet er følsomt over for nye tal.",
+  "BEMÆRK: Rente (10-årig US) hentes live af programmet; jeg kunne ikke bekræfte dagens niveau. Beta ca. 1,1 (Stockanalysis).",
+  "BEMÆRK: Peers er sat til de store platformselskaber (Alphabet, Amazon, Apple, Meta, Oracle). Yahoos automatiske peers fra branchen 'Software - Infrastructure' (PLTR, PANW, CRWD, FTNT, ORCL) handles til median-P/E 124-166 og EV/EBITDA 127-170, fordi flere af dem næsten ikke tjener penge endnu. Det gav en multipelværdi på 3.873 USD, over 7 gange kursen. De store platformselskaber ligner Microsoft i størrelse, indtjening og forretning (cloud, software, annoncer) og handles til P/E ca. 14-38 (median ca. 20) mod Microsofts ca. 25 (Yahoo, 12. dec. 2026)."
+ ],
+ "kilder": [
+  "Yahoo/GuruFocus, Q4 FY26 nøgletal (29. juli 2026): https://finance.yahoo.com/markets/stocks/articles/microsoft-corp-msft-q4-2026-050436699.html",
+  "Motley Fool, transskription af Q4 FY26 (Amy Hood): https://www.fool.com/earnings/call-transcripts/2026/08/07/microsoft-msft-q4-2026-earnings-call-transcript/",
+  "CFO Dive, investeringsplaner og regnskabsændring: https://www.cfodive.com/news/microsoft-holds-line-ai-spending-plans/826648/",
+  "The Star, kapitalomkostninger og fri pengestrøm: https://www.thestar.com.my/business/business-news/2026/07/31/microsoft-sees-strong-cash-flow-lower-capex",
+  "Webull, ordrebeholdning og OpenAI: https://www.webull.com/news/15317720163771392",
+  "Stockanalysis, nøgletal pr. 20. okt. 2026: https://stockanalysis.com/stocks/msft/statistics/",
+  "Fortune, OpenAI-omstruktureringen (28. okt. 2025): https://fortune.com/2025/10/28/openai-for-profit-restructuring-microsoft-stake"
+ ]
+}

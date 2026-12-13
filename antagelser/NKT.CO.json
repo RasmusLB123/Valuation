@@ -1,0 +1,152 @@
+{
+ "_note": "Research 12. dec 2026 (Q1-Q3-rapport 19. nov. 2026; årsregnskab 24. feb. 2027). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "valutakurs": 7.46,
+ "peers": [
+  "PRY.MI",
+  "NEX.PA"
+ ],
+ "s2c": 3.0,
+ "skat": 0.23,
+ "g_term": 0.025,
+ "roic_term": 0.15,
+ "g_forloeb": [
+  0.05,
+  0.17,
+  0.13,
+  0.08,
+  0.06,
+  0.05,
+  0.04,
+  0.035,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.077,
+  0.085,
+  0.105,
+  0.115,
+  0.12,
+  0.12,
+  0.115,
+  0.11,
+  0.11,
+  0.11
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.04,
+   0.1,
+   0.08,
+   0.04,
+   0.03,
+   0.03,
+   0.03,
+   0.025,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.075,
+   0.08,
+   0.09,
+   0.09,
+   0.09,
+   0.085,
+   0.08,
+   0.08,
+   0.08,
+   0.08
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.05,
+   0.19,
+   0.15,
+   0.1,
+   0.08,
+   0.06,
+   0.05,
+   0.04,
+   0.035,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.078,
+   0.09,
+   0.115,
+   0.13,
+   0.135,
+   0.135,
+   0.135,
+   0.13,
+   0.13,
+   0.13
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "NKT guidance 2026 (fastholdt 19. nov.)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning til standardmetalpriser ca. 2,65-2,75 mia. EUR; operationel EBITDA ca. 400-430 mio. EUR, nu ventet i den øvre ende"
+  },
+  {
+   "kilde": "NKT Q1-Q3 2026",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 2.777 mio. EUR (2.718); til standardmetalpriser 1.940 (2.079), organisk -7 %; operationel EBITDA 312 (305), margin 16,1 % (14,7 %). Faldet skyldes et højt sammenligningsgrundlag fra Champlain Hudson-projektet og reparationer i 2025 samt projekttiming"
+  },
+  {
+   "kilde": "Ordrebog Transmission",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "12,4 mia. EUR ved udgangen af Q3 (13,0 mia. i Q2), ca. 3,5 års omsætning; ekskl. fem TenneT-rammeaftaler anslået til over 2,5 mia. EUR"
+  },
+  {
+   "kilde": "Kapacitet",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "ny højspændingsfabrik i Karlskrona starter kommerciel opstart i Q2 2027 (lidt før plan); Köln-kapacitet og andet kabelskib i drift i 2027. Det er grunden til, at væksten kan springe op i 2027-2028"
+  },
+  {
+   "kilde": "Analytikerkonsensus (13 analytikere, 28. okt. 2026)",
+   "aar1": 0.052,
+   "aar2": 0.18,
+   "type": "konsensus",
+   "kommentar": "omsætning (faktiske metalpriser) 3.751 / 4.425 / 5.068 / 5.529 / 5.920 mio. EUR for 2026-2030; operationel EBITDA 424 / 570 / 759 / 873 / 972; fri pengestrøm -392 / 119 / 362 / 494 / 632. Vækst i procent er min beregning (2025-basis ca. 3.565)"
+  },
+  {
+   "kilde": "Analytikere efter Q3",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytikere",
+   "kommentar": "JPMorgan hævede til køb, kursmål 1.020 kr. (3. dec.); Jefferies køb 1.277; Berenberg køb 1.110; Barclays hold 955. Kursen ca. 812 kr. 3. dec. og ca. 750 kr. 9. dec.; 52-ugers spænd 710-1.135"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten afgjort og er et mellemår: organisk -7 %, men højere marginer. Væksten kommer i 2027-2028, når Karlskrona, Köln og det nye kabelskib kommer i drift, og ordrebogen på 12,4 mia. EUR (ca. 3,5 års omsætning) skal leveres. Kilderne er enige om, at efterspørgslen efter højspændingskabler til havvind og elnet er stærk og sikret mange år frem; de er uenige om, hvor hurtigt NKT kan omsætte ordrebogen, og om marginerne holder, når konkurrenterne (Prysmian, Nexans, asiatiske producenter) også udvider. Jeg ligger tæt på konsensus i 2027 (+17 %) og lidt under i 2028, og lader væksten aftage mod 2,5 %, fordi udbygningsbølgen ikke varer evigt.",
+ "begrundelse": [
+  "FAKTA: Nettokasse 471 mio. EUR ved udgangen af Q3 2026; fri pengestrøm i Q3 -127 mio. pga. driftskapital og kapacitetsinvesteringer. 53,45 mio. aktier.",
+  "BEMÆRK: Modellen bruger omsætning til faktiske metalpriser (det Yahoo rapporterer), som er ca. 40 % højere end omsætning til standardmetalpriser, fordi kobber og aluminium sendes videre til kunderne. Marginerne nedenfor er derfor målt på faktisk omsætning og er lavere end NKTs egne marginer på ca. 16 %.",
+  "SKØN (min beregning ud fra konsensus): EBIT-margin på faktisk omsætning ca. 7,7 % i 2026, 8,5 % i 2027, 10,5 % i 2028 og 11,5-12 % i 2029-2030. Jeg har regnet baglæns fra konsensus for nettoresultat (233-593 mio. EUR) med ca. 23 % skat og lidt renteindtægt; afskrivningerne er ikke oplyst og dermed et skøn.",
+  "SKØN: Langsigtet margin 11 % i base (lidt under toppen), 8 % i bear (prispres, forsinkelser, cyklusvending) og 13 % i bull (fortsat stram markedssituation).",
+  "SKØN: Omsætning pr. investeret euro (s2c) 3,0. Det giver en fri pengestrøm under konsensus i 2028-2030, men opvejer, at modellen ikke ser de store investeringer i 2026 (investeringsstrøm ca. -630 mio. EUR).",
+  "SKØN: Skat 23 % (blanding af Danmark, Sverige og Tyskland); langsigtet vækst 2,5 %; ROIC på ny kapital 15 %.",
+  "BEMÆRK: Regnskabet er i EUR, kursen i DKK. Valutakursen 7,46 er sat i filen (kronen er bundet til euroen).",
+  "BEMÆRK: Risikofri rente for DKK er standard 3 % i modellen. Næste regnskab og guidance for 2027 kommer 24. feb. 2027 og kan ændre billedet meget.",
+  "BEMÆRK: Peers er Prysmian og Nexans. Jeg har ikke tjekket, om Yahoo leverer brugbare tal for dem."
+ ],
+ "kilder": [
+  "NKT, Q1-Q3 2026-rapport (19. nov. 2026): https://investors.nkt.com/financial-reports/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution/",
+  "NKT, analytikerkonsensus (28. okt. 2026): https://investors.nkt.com/share-information/analysts-and-consensus/",
+  "Investing.com, NKT Q3-præsentation: https://www.investing.com/news/company-news/nkt-q3-2026-slides-margins-rise-as-revenue-dips-backlog-solid-93CH-5038234",
+  "Investing.com, kursmål og kurs (3. dec. 2026): https://uk.investing.com/equities/nkt-holding",
+  "De Belegger, kurs 9. dec. 2026: https://www.debelegger.nl/en/stock/NKT.CO",
+  "onvista, antal aktier: https://www.onvista.de/aktien/NKT-A-S-Aktie-DK0010287663"
+ ]
+}

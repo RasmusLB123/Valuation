@@ -1,0 +1,152 @@
+{
+ "_note": "Research 18. okt 2026 (TSMC Q3 2026 offentliggjort 15. okt). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "aktier": 5186000000.0,
+ "s2c": 1.5,
+ "roic_term": 0.15,
+ "g_forloeb": [
+  0.47,
+  0.25,
+  0.18,
+  0.14,
+  0.1,
+  0.08,
+  0.06,
+  0.05,
+  0.04,
+  0.03
+ ],
+ "margin_forloeb": [
+  0.58,
+  0.56,
+  0.54,
+  0.52,
+  0.51,
+  0.5,
+  0.5,
+  0.49,
+  0.49,
+  0.48
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.44,
+   0.05,
+   -0.05,
+   0.03,
+   0.05,
+   0.05,
+   0.04,
+   0.04,
+   0.03,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.56,
+   0.48,
+   0.42,
+   0.42,
+   0.43,
+   0.43,
+   0.43,
+   0.43,
+   0.43,
+   0.43
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.5,
+   0.38,
+   0.28,
+   0.2,
+   0.15,
+   0.12,
+   0.09,
+   0.07,
+   0.05,
+   0.04
+  ],
+  "margin_forloeb": [
+   0.59,
+   0.59,
+   0.58,
+   0.57,
+   0.56,
+   0.55,
+   0.55,
+   0.54,
+   0.54,
+   0.53
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "TSMC: forventning for hele 2026 (okt. 2026)",
+   "aar1": 0.44,
+   "aar2": null,
+   "type": "FAKTA (HL)",
+   "kommentar": "ca. +44 % i USD, hævet fra ca. +30 % i januar. I NT$ er væksten højere (min beregning ca. +47 %), fordi NT$ er svækket"
+  },
+  {
+   "kilde": "TSMC: Q4 2026 guidance",
+   "aar1": 0.58,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "52,3-54,3 mia. USD = +55 % til +61 % år/år; Q3 var 46,7 mia. USD (+41 % i USD, +51 % i NT$)"
+  },
+  {
+   "kilde": "TSMC: langsigtet AI-mål",
+   "aar1": null,
+   "aar2": null,
+   "type": "selskabets egen forventning",
+   "kommentar": "AI-acceleratorer: vækst i midten til høje 50'ere % om året 2024-29 (hævet fra ca. 50 %). Samlet omsætning: ca. 25 % om året 2024-29 (januar 2026-guidance, sandsynligvis forældet)"
+  },
+  {
+   "kilde": "Min kontrolregning af 25 %-målet",
+   "aar1": null,
+   "aar2": 0.16,
+   "type": "beregning",
+   "kommentar": "Ca. 25 % om året fra 2024 (ca. 90 mia. USD, fra hukommelsen) giver ca. 275 mia. i 2029. Efter ca. 176 mia. i 2026 svarer det til kun ca. +16 % om året 2027-29, så målet er sandsynligvis sat for lavt"
+  },
+  {
+   "kilde": "Hargreaves Lansdown (15. okt. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "TSMC har over 70 % af udliciteret chipproduktion; AI-målet vurderes for lavt; forward P/E 20,5 mod 10-års gennemsnit 19,8"
+  },
+  {
+   "kilde": "Kundernes investeringer (Moody's, maj 2026)",
+   "aar1": null,
+   "aar2": 0.27,
+   "type": "uafhængig kilde",
+   "kommentar": "Hyperscaler-capex ca. 785 mia. USD i 2026 og tæt på 1.000 mia. i 2027 (+27 %); advarer om stigende gæld"
+  },
+  {
+   "kilde": "Investeringer i kapacitet",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA (kilderne uenige)",
+   "kommentar": "Capex 2026: 52-56 mia. USD (januar) og 60-64 mia. (nævnt i oktober); de næste tre år 'markant højere' end de seneste tre; ca. 25 nye fabrikker"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten givet af tre kvartaler og en kraftig Q4-guidance (+47 % i NT$). Fra 2027 er kilderne uenige: TSMC's AI-mål peger højt, mens det eneste uafhængige tal (kundernes investeringer, +27 % i 2027) og min kontrolregning peger lavere. Jeg lander på +25 % i 2027 og aftrapper til +3 %. Marginen holdes tæt på 58 % og glider mod 48 %, fordi 2nm-opstart, udenlandske fabrikker og stigende afskrivninger presser, mens prissætningsmagten holder så længe efterspørgslen overstiger udbuddet.",
+ "begrundelse": [
+  "FAKTA: Q3 2026 omsætning 1.494 mia. NT$ (46,7 mia. USD), bruttomargin 66,4 %, driftsmargin 58,7 %, nettoresultat 763 mia. NT$ (+69 %), EPS 29,43 NT$ (4,60 USD pr. ADR). Q4-guide: bruttomargin 65-67 %, driftsmargin 56,5-58,5 % (kurs 31,8 NT$ pr. USD). 2nm var 8 % af waferomsætningen, 3nm 33 %, 5nm 28 %. HPC 68 % af omsætningen.",
+  "FAKTA: Nettokontanter ca. 93,6 mia. USD og frit cashflow 14,9 mia. USD i Q3 (HL). Modellen bruger selv nettogælden fra regnskabet.",
+  "SKØN: Driftsmargin 58 % i 2026 (Q3 58,7 %, Q4-guide ca. 57,5 %) glidende til 48 % i 2035. Historisk lå den lavere (lavere 40'ere til lave 50'ere, fra hukommelsen, ikke genverificeret), så 48 % forudsætter, at AI-efterspørgslen og prisstyrken delvist holder.",
+  "SKØN: Omsætning pr. investeret krone sat til 1,5 (nettoinvestering på ca. 27 mia. USD om året ved 60 mia. i capex og ca. 33 mia. i afskrivninger giver ca. 0,9 bio. NT$ for ca. 1,4 bio. NT$ mere omsætning i 2027). Terminal ROIC 15 %.",
+  "FAKTA (2025, ældre): USA har 20 % told på taiwanske varer, men TSMC blev i august 2025 fritaget for en varslet chiptold på ca. 100 %, mod investering i USA (100 mia. USD-plan). Er dette ændret siden, har jeg ikke fundet det.",
+  "SKØN: Bear = AI-investeringerne bremser i 2027-28, told eller geopolitik rammer, og marginen falder mod 43 %. Bull = efterspørgslen holder TSMC's AI-mål, og marginen forbliver over 53 %. Geopolitisk risiko ved Taiwan er ikke modelleret som en egen sandsynlighed.",
+  "BEMÆRK: Regnskabet er i NT$ og aktien i USD, og 1 ADR = 5 almindelige aktier (ca. 25,9 mia. aktier fra hukommelsen). Modellen bruger 5,186 mia. ADR'er og omregner med live-kurs. Pengestrømmene er i NT$, men diskonteres med en dollar-rente, hvilket er en forenkling.",
+  "BEMÆRK: Beta, WACC og skat beregnes af modellen. Multipler mod peers er upålidelige for TSMC; læs dem med forsigtighed."
+ ],
+ "kilder": [
+  "TSMC Q3 2026 (pressemeddelelse): https://pr.tsmc.com/english/news/3346",
+  "Hargreaves Lansdown, TSMC Q3 (15. okt. 2026): https://www.hl.co.uk/shares/share-research/tsmc-q3-results-strong-quarter-record-guidance",
+  "CryptoBriefing, Q4-guidance og capex: https://cryptobriefing.com/tsmc-q4-revenue-forecast-record-q3-profit/",
+  "Fintool, TSMC-guidance januar 2026: https://fintool.com/news/tsmc-q4-record-capex-ai-boom",
+  "Moody's via DatacenterDynamics, hyperscaler capex: https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/",
+  "Anadolu, TSMC fritaget for chiptold (aug. 2025): https://www.aa.com.tr/en/economy/tsmc-stock-surges-as-firm-gets-exemption-from-trumps-100-chip-tariff/3652633"
+ ]
+}

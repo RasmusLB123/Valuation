@@ -1,0 +1,139 @@
+{
+ "_note": "Research 18. okt 2026 (Nike Q1 FY2027 offentliggjort 1. okt). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "roic_term": 0.14,
+ "g_forloeb": [
+  -0.085,
+  0.02,
+  0.05,
+  0.05,
+  0.04,
+  0.04,
+  0.035,
+  0.03,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.048,
+  0.058,
+  0.072,
+  0.085,
+  0.09,
+  0.093,
+  0.095,
+  0.095,
+  0.095,
+  0.095
+ ],
+ "bear": {
+  "g_forloeb": [
+   -0.11,
+   -0.03,
+   0.0,
+   0.02,
+   0.02,
+   0.02,
+   0.02,
+   0.02,
+   0.02,
+   0.02
+  ],
+  "margin_forloeb": [
+   0.04,
+   0.04,
+   0.05,
+   0.06,
+   0.065,
+   0.07,
+   0.07,
+   0.07,
+   0.07,
+   0.07
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   -0.06,
+   0.06,
+   0.09,
+   0.08,
+   0.06,
+   0.05,
+   0.04,
+   0.035,
+   0.03,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.052,
+   0.07,
+   0.09,
+   0.105,
+   0.115,
+   0.12,
+   0.12,
+   0.12,
+   0.12,
+   0.12
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Nike guidance for regnskabsåret 2027 (til maj 2027)",
+   "aar1": -0.085,
+   "aar2": null,
+   "type": "FAKTA (investingLive)",
+   "kommentar": "omsætning falder med et 'højt éncifret' procenttal (tallet viser midten af 7-9 %); justeret EPS 1,15-1,35 USD"
+  },
+  {
+   "kilde": "Nike Q1 FY2027 (kvartal til aug. 2026)",
+   "aar1": -0.04,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning ca. 11,2 mia. USD (-4 %, under forventning); bruttomargin 42,8 % (42,2 %); EPS 0,48 (0,49); lager ca. 7,8 mia.; Greater China EBIT ca. 250 mio. mod ventet 310"
+  },
+  {
+   "kilde": "Nike regnskabsåret 2026 (faktisk)",
+   "aar1": 0.0,
+   "aar2": null,
+   "type": "FAKTA (Nike)",
+   "kommentar": "46,4 mia. USD, uændret (-2 % i faste valutakurser); Nike Direct -6 % (digital -12 %); wholesale +6 %; Converse -31 %; Kina og Europa faldt, Nordamerika voksede; bruttomargin 42,9 %"
+  },
+  {
+   "kilde": "Engangsgevinst i Q4 FY2026",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "Q4 EPS 0,72 inkl. 0,52 fra refusion af told (IEEPA, 986 mio. USD i bruttomarginen). Uden engangsposten ca. 1,58 for hele året (min beregning) mod guidance 1,15-1,35 for FY2027"
+  },
+  {
+   "kilde": "Analytikere efter Q1 (2. okt. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "UBS: nedgangen er måske ikke slut, estimater kan falde mere; Citigroup: sagen drives nu af omkostningsbesparelser; Citigroup: adidas og Puma kan tage markedsandele; aktien ca. -45 % i 2026, ca. 31 USD (laveste siden 2013)"
+  },
+  {
+   "kilde": "Konkurrenternes udvikling (adidas)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "adidas vokser omkring 15 % i Kina og tager andele (Piper Sandler); en handler kaldte Nikes problemer 'hjemmelavede', så det er ikke hele branchen"
+  }
+ ],
+ "vaekst_konklusion": "2027 (regnskabsår til maj) er i praksis givet af ledelsens egen guidance: omsætning ca. -8,5 %. Jeg tror ikke på hurtig bund, fordi Q1 allerede var -4 %, Kina er svag, og Nike Direct falder; derfor ligger bear tæt på -11 %. Derefter forudsætter jeg en langsom bedring (+2 %, +5 %) fra et lavt niveau, ikke tilbage til tidligere vækst, fordi On, Hoka, adidas og kinesiske mærker tager andele. Kilderne er mest enige om, at 2027 bliver svagt og at bundet kommer senere end markedet ventede; de er uenige om, hvor hurtigt Nike kan genvinde Kina og detailhandel.",
+ "begrundelse": [
+  "FAKTA: Nike regnskabsåret 2026: omsætning 46,4 mia. USD, nettoresultat 3,1 mia. (-3 %), EPS 2,10, skattesats 20,3 %, kontanter 9,0 mia., udbytte 2,4 mia., aktietilbagekøb kun 123 mio. USD af et program på 18 mia.",
+  "SKØN (min beregning ud fra guidance): EBIT-margin ca. 4,8 % i FY2027 (justeret EPS 1,25 i midten x ca. 1,48 mia. aktier giver ca. 1,85 mia. i overskud, ca. 2,3 mia. før skat, ca. 2,05 mia. EBIT på ca. 42,5 mia. omsætning). Antallet af aktier er fra hukommelsen; Nikes EBIT er ikke oplyst i pressemeddelelsen.",
+  "SKØN: Marginen stiger til ca. 9,5 % fra FY2032 (tidligere 12-13 %, fra hukommelsen), fordi bruttomarginen bedres, omkostninger skæres, men konkurrencen er hårdere. Bear 7 % og bull 12 %.",
+  "BEMÆRK: Regnskabsåret slutter i maj, så 'år 1' er FY2027 (juni 2026 - maj 2027). Q1 er allerede offentliggjort, så mere end en fjerdedel af året er kendt.",
+  "BEMÆRK: Omsætning pr. investeret krone og skat beregnes af modellen. Multipler mod peers er ikke retvisende, når indtjeningen er så lav; læs dem med forsigtighed.",
+  "BEMÆRK: Jeg har ikke fundet en uafhængig branchevækst for sportsartikler (GlobalData-artiklen om 'nye markeder som motor' kunne ikke læses til bunds), så markedsvæksten er et skøn."
+ ],
+ "kilder": [
+  "InvestingLive, Nike Q1 FY2027 og guidance: https://investinglive.com/stocks/nike-beats-q1-profit-estimates-but-sees-fiscal-2027-revenue-falling-high-single-digits/",
+  "Nike, regnskabsåret 2026: https://about.nike.com/en-GB/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results",
+  "Der Aktionär (dpa-AFX, 2. okt. 2026), analytikere og aktiekurs: https://www.deraktionaer.de/nachricht/aktien-im-fokus-2-nike-droht-13-jahres-tief-wegen-schwacher-geschaefte-555765.html",
+  "OptionFinance, adidas og Piper Sandler (5. okt. 2026): https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-05-les-analystes-au-secours-dadidas-mais-sans-grand-effet.html"
+ ]
+}

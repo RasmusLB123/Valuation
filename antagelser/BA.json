@@ -1,0 +1,165 @@
+{
+ "_note": "Research 21. okt 2026 (Q3-regnskab kommer 27. okt. før åbning). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "rev0": 89463000000.0,
+ "margin_nu": 0.013,
+ "s2c": 6.0,
+ "roic_term": 0.14,
+ "g_term": 0.03,
+ "skat": 0.21,
+ "g_forloeb": [
+  0.095,
+  0.08,
+  0.08,
+  0.07,
+  0.06,
+  0.05,
+  0.045,
+  0.04,
+  0.035,
+  0.03
+ ],
+ "margin_forloeb": [
+  0.01,
+  0.05,
+  0.085,
+  0.1,
+  0.105,
+  0.108,
+  0.108,
+  0.108,
+  0.108,
+  0.108
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.07,
+   0.04,
+   0.05,
+   0.05,
+   0.04,
+   0.035,
+   0.03,
+   0.03,
+   0.03,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.0,
+   0.02,
+   0.045,
+   0.06,
+   0.07,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.1,
+   0.11,
+   0.1,
+   0.09,
+   0.08,
+   0.06,
+   0.05,
+   0.04,
+   0.035,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.012,
+   0.06,
+   0.095,
+   0.115,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Boeing 2025 (faktisk)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 89,5 mia. USD; 600 leverede fly (737: 447); driftsresultat 4,3 mia. inkl. 9,7 mia. gevinst på salg af Digital Aviation Solutions, så uden gevinst et underskud på ca. 5,4 mia. (min beregning); fri pengestrøm -1,9 mia."
+  },
+  {
+   "kilde": "Boeing H1 2026",
+   "aar1": 0.11,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 46,8 mia. (+11 %); driftsmargin 1,3 % (kerne 0,6 %); fri pengestrøm -0,8 mia.; Q2 omsætning 24,6 mia. (+8 %), fri pengestrøm +0,6 mia."
+  },
+  {
+   "kilde": "Boeing leverancer Q3 2026",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "161 fly i Q3 (737: 124, 787: 22, 777: 5, 767: 10) og 475 hidtil i 2026 mod 600 i hele 2025; forsvar 33 leverancer i Q3"
+  },
+  {
+   "kilde": "Boeing mål 2026",
+   "aar1": 0.095,
+   "aar2": null,
+   "type": "FAKTA (guidance via Hudson Labs) + konsensus",
+   "kommentar": "ca. 500 leverancer af 737 og 90-100 af 787; fri pengestrøm 1-3 mia. USD (bekræftet 'på sporet'); anlægsinvesteringer ca. 4 mia.; konsensus for omsætning ca. 98,0 mia. (+9,5 %)"
+  },
+  {
+   "kilde": "Analytikerkonsensus fri pengestrøm",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytikere (TIKR)",
+   "kommentar": "2,18 mia. (2026), 5,55 mia. (2027), 9,75 mia. (2028); Boeings eget mål på over 10 mia. i 2030 og forsvarsmargin høj énciffet"
+  },
+  {
+   "kilde": "Ordrebeholdning",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "715 mia. USD pr. 30. juni (rekord); heraf fly 597 mia. (over 6.200 fly), forsvar 85 mia., service 33 mia."
+  },
+  {
+   "kilde": "Produktionstakt",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "737 er på vej op til 47 pr. måned (vinger er flaskehals); 52 kræver Everett North Line; 787 er 8 pr. måned med mål 10; 737-7/-10 certificering ventet 2026, første levering 2027; 777X første levering 2027"
+  },
+  {
+   "kilde": "Analytikere efter softwarefejl",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytikere",
+   "kommentar": "Morgan Stanley kursmål 225 (Equal Weight, fra 250), RBC 235 (Outperform, fra 265); gennemsnit ca. 267-268 (18 køb, 7 outperform, 4 hold); laveste mål faldt fra 248 til 206"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten afgjort: 475 fly er leveret efter ni måneder, H1 er +11 % og konsensus ligger omkring 98 mia. (+9,5 %). 2027-2028 afhænger af produktionstakten (737 fra 47 mod 52, 787 fra 8 mod 10) og af, at 777X og 737-10 certificeres, så jeg bruger +8 % om året i to år. Kilderne er enige om, at ordrebeholdningen (715 mia.) sikrer efterspørgslen i mange år; de er uenige om, hvor hurtigt Boeing kan producere og certificere, og om der kommer flere regninger (forsvarsprogrammer, 777X). Bear antager forsinkelser og nye tab, så marginen kun når 7,5 %; bull når 12,5 % (Airbus-lignende) fra 2030.",
+ "begrundelse": [
+  "FAKTA: Q2 2026: omsætning 24,56 mia. USD, driftsresultat 156 mio., kernedrift 1 mio., nettotab 428 mio. Fly: BCA -322 mio. (-2,7 %), BDS -15 mio., services 968 mio. (18,1 %). Forsvarsprogrammet VC-25B kostede 280 mio. i Q2.",
+  "FAKTA: Gæld 45,9 mia. og kontanter 20,0 mia. pr. 30. juni 2026 (Stockanalysis 21. okt.: gæld 48,4 mia., kontanter 19,3 mia., nettogæld 29,1 mia.; 790 mio. aktier; markedsværdi 150,5 mia.; kurs 190,47 USD). En betaling på 700 mio. til det amerikanske justitsministerium falder i Q3.",
+  "SKØN: Omsætning FY2026 98 mia. (konsensus), derefter +8 %, +8 %, +7 %, +6 % og aftrappende. Basisåret er FY2025 (89,5 mia.).",
+  "SKØN: Driftsmargin 1 % i 2026 (H1 var 1,3 % GAAP), 5 % i 2027, 8,5 % i 2028, 10 % i 2029 og ca. 10,8 % herfra. Til sammenligning ligger Airbus omkring 10 % og Boeing havde ca. 11-12 % i 2018 (begge fra hukommelsen, ikke kontrolleret). Boeings eget mål om over 10 mia. USD i fri pengestrøm i 2030 peger på en margin i den størrelsesorden.",
+  "SKØN: Omsætning pr. investeret krone (s2c) er sat højt (6), fordi Boeing har et lager på næsten 100 mia. og kun investerer ca. 4 mia. om året; vækst kræver derfor meget lidt ny kapital, når produktionen skrues op. Min fri pengestrøm (FCFF, før renter) bliver ca. 6,3 mia. i 2028 mod analytikernes ca. 9,8 mia. efter renter (ca. 12 mia. før renter, min omregning), så mit Base-scenarie er mere forsigtigt end konsensus. Modellen kan ikke modellere lagerfrigivelse og forudbetalinger fra kunder, som analytikerne regner med.",
+  "SKØN: Skat 21 % (amerikansk selskabsskat); Boeings effektive skat er upålidelig på grund af tab. ROIC langsigtet 14 %.",
+  "BEMÆRK: Yahoos regnskabsdata for Boeing er forvredet af en gevinst på 9,7 mia. i 2025 og en afsat 777X-regning (4,9 mia. i Q3 2025), så historiske marginer er ikke retvisende; derfor er margin og omsætning sat manuelt i filen.",
+  "BEMÆRK: Q3-regnskabet kommer 27. oktober før åbning. Nye tab på forsvarsprogrammer eller 777X, en SPEEA-strejke eller en forsinkelse af 737-10 (FAA holder certificeringen tilbage efter en softwarefejl i landingsprocedurer, aktien faldt ca. 7 % 28. sept.) kan flytte værdien meget.",
+  "BEMÆRK: Boeing har ingen pålidelig P/E, så multipler giver ikke mening; peers (Airbus, RTX, GE Aerospace) har helt anden indtjening.",
+  "BEMÆRK: Rente (10-årig US) hentes live af programmet; jeg kunne ikke bekræfte dagens niveau. Beta 1,26 (Stockanalysis)."
+ ],
+ "kilder": [
+  "Boeing, Q2 2026-regnskab (28. juli 2026): https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Second-Quarter-Results/default.aspx",
+  "Boeing, Q4/helårsregnskab 2025 (27. jan. 2026): https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Fourth-Quarter-Results/default.aspx",
+  "Boeing, leverancer Q3 2026 (13. okt. 2026): https://boeing.mediaroom.com/2026-10-13-Boeing-Announces-Third-Quarter-Deliveries",
+  "Hudson Labs, Q3 2026 preview (6. okt. 2026): https://www.hudson-labs.com/research/boeing-q3-2026-earnings-preview-ba-results-and-outlook",
+  "TIKR, analytikere og konsensus (20. okt. 2026): https://www.tikr.com/blog/faa-set-to-clear-boeings-737-max-10-why-analysts-are-cutting-targets-anyway",
+  "Virginia Business, FAA og 737-10-softwarefejl (29. sept. 2026): https://virginiabusiness.com/us-faa-delays-boeing-737-max-10-certification-software-issue/",
+  "Stockanalysis, nøgletal pr. 20. okt. 2026: https://stockanalysis.com/stocks/ba/statistics/"
+ ]
+}

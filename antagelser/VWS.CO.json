@@ -1,0 +1,163 @@
+{
+ "_note": "Research udarbejdet 18. okt 2026 (regnskaber til og med Q2 2026; Q3 offentliggøres senere). FAKTA har kilde; SKØN er mit eget bud. Ikke investeringsrådgivning.",
+ "basis_regnskab": "FY2025: omsætning 18.822 mio. EUR, EBIT-margin før særlige poster 5,7 %",
+ "rev0": 18822000000.0,
+ "margin_nu": 0.057,
+ "s2c": 3.0,
+ "roic_term": 0.12,
+ "g_forloeb": [
+  0.11,
+  0.08,
+  0.07,
+  0.06,
+  0.05,
+  0.04,
+  0.035,
+  0.03,
+  0.025,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.08,
+  0.085,
+  0.088,
+  0.088,
+  0.085,
+  0.085,
+  0.083,
+  0.082,
+  0.08,
+  0.08
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.05,
+   0.0,
+   -0.03,
+   0.0,
+   0.02,
+   0.03,
+   0.03,
+   0.025,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.07,
+   0.055,
+   0.045,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05,
+   0.05
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.14,
+   0.12,
+   0.1,
+   0.09,
+   0.07,
+   0.06,
+   0.05,
+   0.04,
+   0.03,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.09,
+   0.1,
+   0.11,
+   0.115,
+   0.115,
+   0.11,
+   0.11,
+   0.11,
+   0.105,
+   0.1
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Vestas guidance 2026 (12. aug 2026)",
+   "aar1": 0.116,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 20-22 mia. EUR mod 18,8 i 2025 (+6 % til +17 %; tallet viser midten); EBIT-margin hævet til 7-9 %"
+  },
+  {
+   "kilde": "Analytikerkonsensus før Q2 (jan. 2026)",
+   "aar1": 0.116,
+   "aar2": null,
+   "type": "FAKTA (gengivet af EnergyWatch)",
+   "kommentar": "21,0 mia. EUR og 7,2 % margin for 2026"
+  },
+  {
+   "kilde": "Jyske Bank (jan. 2026): sikret omsætning",
+   "aar1": 0.036,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "9,8 GW og ca. 19,5 mia. EUR sikret til 2026 = bunden af guidance"
+  },
+  {
+   "kilde": "Ordrebeholdning Q2 2026",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "vindmøller 36,0 mia. EUR (36,3 i marts), service 40,9 mia., samlet 76,9 mia. (+9,6 mia. år/år); ordreindgang 3,3 GW < leverancer 3,5 GW, ingen offshore-ordrer i Q2"
+  },
+  {
+   "kilde": "Pris pr. ny ordre",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA (HCA/Inderes)",
+   "kommentar": "1,00 mio. EUR/MW mod 1,16, skyldes amerikanske projekter"
+  },
+  {
+   "kilde": "GWEC: global markedsvækst 2025-30",
+   "aar1": 0.07,
+   "aar2": 0.06,
+   "type": "branchesynspunkt",
+   "kommentar": "151 GW (2025) til 162 (2026), 172 (2027), 207 (2030) = 6,5 % CAGR; Europa onshore 12 % CAGR; verden ekskl. Kina/USA onshore 11,3 % CAGR; USA nedjusteret 16 GW"
+  },
+  {
+   "kilde": "Konkurrence fra Kina (BNEF, 2023-tal, ældre)",
+   "aar1": null,
+   "aar2": null,
+   "type": "branchesynspunkt",
+   "kommentar": "kinesiske møller ca. 20 % billigere uden for Kina; seks af top-10 producenter er kinesiske"
+  },
+  {
+   "kilde": "USA: told og skattefradrag",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "CFO (nov. 2025): told-usikkerhed får kunder til at vente; projekter skal være påbegyndt før 4. juli 2026 eller i drift ved udgangen af 2027 for at få fradrag"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten givet af ordrebogen og guidance, så jeg lander tæt på midten (+11 %). Derefter bremses væksten: markedet vokser ca. 6-7 % i enheder, men ordrepriserne falder, ordreindgangen lå under leverancerne i Q2, og kinesiske konkurrenter presser. Service (ca. 40 mia. i kontrakter) giver stabilitet. Jeg aftrapper fra +8 % til 2,5 % og lægger marginen på 8-9 % (mod 5,7 % i 2025), men ikke højere, fordi prispresset og USA-usikkerheden kan æde forbedringen.",
+ "begrundelse": [
+  "FAKTA: Q2 2026 omsætning 4.723 mio. EUR (+26 % år/år), EBIT før særlige poster 446 mio. (9,4 % margin mod 1,5 % året før); analytikerne ventede 205 mio. og 4,5 % (HCA/Inderes). Adjusted free cash flow 94 mio. EUR. Nyt aktietilbagekøb på 400 mio. EUR til årets udgang.",
+  "FAKTA: Turbinemarginen (Power Solutions) var 10,4 % i Q2 mod -0,4 % året før; servicemargin 16,6 % mod 17,2 % (højere afskrivning på offshore-skibe). Vestas oplyser ikke margin for offshore separat.",
+  "SKØN: Én stærk kvartalsmargin siger lidt, da Q2 også var Q2 2025's lave sammenligningsgrundlag. Jeg bruger derfor 8,0 % i 2026 (guidance 7-9 %), stigende til højst 8,8 % og tilbage til 8 %, ikke 9,4 %.",
+  "SKØN: Omsætning pr. investeret krone sat til 3,0 og terminal ROIC til 12 %: investeringer ca. 1,2 mia. EUR/år mod afskrivninger af samme størrelsesorden. Ikke verificeret mod balancen.",
+  "SKØN (kendt tidligere, ikke genverificeret her): Vestas har tidligere haft store garantiafsætninger og kvalitetsproblemer, hvilket er bear-scenariets hovedrisiko sammen med kinesisk priskonkurrence.",
+  "BEMÆRK: Beta, WACC og skat beregnes af modellen. Renten er sat til standard 3 %, fordi modellen kun henter live-rente for USD; angiv 'rf' i denne fil, hvis du vil bruge fx 10-årig tysk rente.",
+  "BEMÆRK: Regnskabet er i EUR, aktien handles i DKK. Modellen omregner med live-kurs fra Yahoo (euroen er bundet tæt til kronen), så tallene sammenlignes direkte med kursen.",
+  "BEMÆRK: Multipler (P/E, EV/EBITDA) mod peers er upålidelige for et selskab, hvis indtjening ændrer sig så meget som Vestas'; læs dem med forsigtighed."
+ ],
+ "kilder": [
+  "Vestas Q2 2026 (Inderes): https://www.inderes.dk/releases/vestas-interim-report-second-quarter-2026",
+  "Vestas hæver forventninger 2026 (Inderes, 12. aug. 2026): https://www.inderes.dk/en/releases/vestas-raises-outlook-for-2026",
+  "HCA-kommentar: overskud dobbelt så højt som forventet: https://www.inderes.fi/en/analyst-comments/hca-red-flag-vestas-profit-is-twice-as-high-as-analysts-expectations-ai",
+  "Vestas årsregnskab 2025 (GreentechLead): https://greentechlead.com/wind/vestas-reports-record-2025-revenue-of-eur-18-8-billion-sets-stronger-2026-outlook-52164",
+  "EnergyWatch, forventninger til 2026: https://energywatch.com/EnergyNews/wind/article18959133.ece",
+  "GWEC Global Wind Market Outlook Q3 2025: https://marketintelligence.gwec.net/wp-content/uploads/2025/12/GWEC_-Global-Wind-Market-Outlook-_Q3-2025.pdf",
+  "BNEF via Enlit, markedsandele og kinesiske producenter (2023-tal): https://www.enlit.world/library/china-dominates-global-wind-turbine-market-shows-bnef-report",
+  "Recharge, Vestas CFO om amerikanske toldrisici (5. nov. 2025): https://www.rechargenews.com/policy/vestas-cfo-us-tariff-uncertainty-means-customers-waiting-to-pull-trigger-on-orders/2-1-1896443"
+ ]
+}

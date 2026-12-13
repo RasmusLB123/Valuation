@@ -1,0 +1,157 @@
+{
+ "_note": "Research udarbejdet 18. okt 2026. FAKTA er mærket FAKTA, mit skøn er mærket SKØN. Ikke investeringsrådgivning.",
+ "basis_regnskab": "FY2026 (slut 3. sep 2026): omsætning 133,2 mia. USD, driftsmargin 74,6 % (seneste 4 kvartaler)",
+ "rev0": 133200000000.0,
+ "margin_nu": 0.746,
+ "skat": 0.16,
+ "s2c": 2.5,
+ "roic_term": 0.14,
+ "g_forloeb": [
+  0.95,
+  0.05,
+  -0.15,
+  -0.15,
+  -0.05,
+  0.03,
+  0.04,
+  0.035,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.78,
+  0.7,
+  0.52,
+  0.4,
+  0.35,
+  0.32,
+  0.32,
+  0.32,
+  0.32,
+  0.32
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.55,
+   -0.35,
+   -0.25,
+   -0.1,
+   0.0,
+   0.03,
+   0.03,
+   0.03,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.62,
+   0.4,
+   0.22,
+   0.15,
+   0.18,
+   0.2,
+   0.2,
+   0.2,
+   0.2,
+   0.2
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   1.3,
+   0.2,
+   0.15,
+   0.08,
+   0.05,
+   0.04,
+   0.04,
+   0.035,
+   0.03,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.8,
+   0.8,
+   0.8,
+   0.75,
+   0.7,
+   0.65,
+   0.6,
+   0.55,
+   0.5,
+   0.45
+  ]
+ },
+ "begrundelse": [
+  "FAKTA: Micron FY2026 omsætning 133,2 mia. USD (DRAM 100,7, NAND 31,8 mia. ifølge 10-K); op mod 40 mia. i FY2024-25. Omsætningen er mere end tredoblet på et år, så Yahoos årsregnskab er forældet; modellen starter fra FY2026.",
+  "FAKTA: Analytikerkonsensus for FY2027 er ca. 275 mia. USD (+106 %) og EPS ca. 168 USD. Ledelsen forventer at prisstigningerne på DRAM/NAND bliver mindre; branchens bitvækst ventes ca. 20-25 % i 2026-28.",
+  "SKØN: Base år 1 sat til +95 % (lidt under konsensus), fordi prisstigningerne aftager og nogle store aftaler har prisloft. Konsensus indebærer ca. 83 % driftsmargin; jeg bruger 78 %.",
+  "FAKTA: SK hynix venter at 2027 bliver 'det værste underskud på udbud nogensinde'; Samsung siger mangel kan række ind i 2028. SK hynix har godkendt ca. 38 mia. USD ekstra kapacitet til 2031 (ny Yongin-fab klar tidligst 2027). Samtidig kan kinesiske CXMT/YMTC udvide.",
+  "SKØN: Base har flad/svag vækst i år 2 (+5 %) og et fald i år 3-5 (-15 %, -15 %, -5 %) når ny kapacitet kommer, og marginen falder til 32 % i år 6-10. Det er over historisk gennemsnit for hukommelse (kontrakter, HBM), men langt under toppen.",
+  "FAKTA: Microns egen 10-K: priser har de seneste 5 år svinget fra ca. +200 % til ca. -50 %, har til tider ligget under produktionsomkostningerne, og en stor del af omkostningerne er faste. Bruttomarginen var -9,1 % i FY2023. Derfor har bear-scenariet en kraftig nedtur.",
+  "SKØN: Bear følger sec-api.io's bear (omsætning -35 %/-25 % i FY28-29, bruttomargin ned mod 45 %); bull følger deres bull (+20 %/+15 %, bruttomargin ~88 %). De er forfatterens skøn, ikke regnskabstal.",
+  "SKØN: Omsætning pr. investeret krone sat til 2,5: kapitaludgifter ca. 54 mia. USD i FY2027 (netto af tilskud), afskrivninger ca. 20 mia. og arbejdskapital ca. 15 % af omsætningsændring giver ca. 50 mia. nettoinvestering for ca. 125 mia. mere omsætning.",
+  "SKØN/UVERIFICERET: Skattesats 16 % (sec-api.io bruger 15,5 %). Jeg kunne ikke læse skattelinjen i 10-K'en, så tallet bør tjekkes.",
+  "FAKTA: Ca. halvdelen af omsætningen kommer fra de ti største kunder; en kunde var 17 % af FY2025. Der er en patentdom på 445 mio. USD under appel og en licensomkostning på 500 mio. USD i Q4 FY2026 (ikke modelleret).",
+  "BEMÆRK: WACC og beta beregnes af modellen (regression mod S&P 500) og er ikke overstyret. Se følsomhedstabellen.",
+  "BEMÆRK: Forward P/E er kun ca. 6 mod 4,5 for SK hynix: markedet priser et kraftigt fald fra nuværende indtjening ind. Multiplerne i rapporten bruger peers (ofte ikke hukommelsesselskaber) og kan derfor være meget misvisende; læs dem med forsigtighed."
+ ],
+ "kilder": [
+  "Micron 10-K FY2026 (SEC): https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm",
+  "sec-api.io, Micron Q4 FY2026 analyse og scenarier til FY2029: https://sec-api.io/insights/micron-technology-mu-financial-and-ratio-analysis-q4-fy2026-results-dram-and-nand-pricing-peer-comparison-and-scenarios-to-fy2029",
+  "KuCoin, 2027 memory chip boom (SK hynix/Samsung kapacitet): https://www.kucoin.com/blog/2027-memory-chip-boom-sk-hynix-samsung",
+  "Moody's via DatacenterDynamics, hyperscaler capex 2026-27: https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/"
+ ],
+ "vaekst_analyse": [
+  {
+   "kilde": "Micron (10-K/guidance): branchens bitvækst DRAM",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "ca. 25 % bitvækst 2026, ca. 20 % 2027-28; priserne ventes at stige mindre"
+  },
+  {
+   "kilde": "sec-api.io, base-scenarie (FY27/FY28)",
+   "aar1": 1.06,
+   "aar2": 0.1,
+   "type": "forfatterens skøn",
+   "kommentar": "EPS-konsensus ~168 i FY27"
+  },
+  {
+   "kilde": "sec-api.io, bear-scenarie",
+   "aar1": 0.59,
+   "aar2": -0.35,
+   "type": "forfatterens skøn",
+   "kommentar": "bruttomargin ned mod 45 % i FY29"
+  },
+  {
+   "kilde": "sec-api.io, bull-scenarie",
+   "aar1": 1.31,
+   "aar2": 0.2,
+   "type": "forfatterens skøn",
+   "kommentar": "kontraktgulve holder"
+  },
+  {
+   "kilde": "SK hynix / Samsung (udbudssiden)",
+   "aar1": null,
+   "aar2": null,
+   "type": "branchesynspunkt",
+   "kommentar": "2027 værste mangel nogensinde; mangel kan række ind i 2028; ny kapacitet (Yongin) fra 2027+"
+  },
+  {
+   "kilde": "Markedet (forward P/E ca. 6, SK hynix ca. 4,5)",
+   "aar1": null,
+   "aar2": null,
+   "type": "markedsprisning",
+   "kommentar": "priser et kraftigt indtjeningsfald ind"
+  },
+  {
+   "kilde": "Historik: prisudsving i 5 år",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA (10-K)",
+   "kommentar": "-50 % til +200 %; bruttomargin -9 % i FY2023"
+  }
+ ],
+ "vaekst_konklusion": "Næste år er næsten låst af priser og kontrakter, så jeg ligger tæt på konsensus (+95 %). Fra år 2 er kilderne uenige: udbudssiden peger på fortsat mangel til 2028, men historikken og ny kapacitet peger på et fald bagefter. Jeg vægter cyklussen tungere end forfatterens +10 % i år 2 og lægger faldet i år 3-5."
+}

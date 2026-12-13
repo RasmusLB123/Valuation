@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS og Office
+.DS_Store
+~$*
+
+# Genereres ved hver kørsel (se eksempler/ for eksempelrapporter)
+Vaerdiansaettelser.xlsx
+rapporter/
+kode/cache/
+
+# Personligt: kontaktoplysninger til SEC EDGAR og lokale sikkerhedskopier
+sec_kontakt.txt
+sikkerhedskopier/
+
+# R
+.Rhistory

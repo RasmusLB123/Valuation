@@ -1,0 +1,139 @@
+{
+ "_note": "Research 18. okt 2026 (adidas Q2 2026 offentliggjort 30. juli; Q3 kommer 29. okt). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "roic_term": 0.15,
+ "g_forloeb": [
+  0.06,
+  0.06,
+  0.06,
+  0.05,
+  0.045,
+  0.04,
+  0.035,
+  0.03,
+  0.03,
+  0.025
+ ],
+ "margin_forloeb": [
+  0.087,
+  0.092,
+  0.097,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.1
+ ],
+ "bear": {
+  "g_forloeb": [
+   0.04,
+   0.0,
+   0.02,
+   0.03,
+   0.03,
+   0.03,
+   0.03,
+   0.025,
+   0.025,
+   0.025
+  ],
+  "margin_forloeb": [
+   0.082,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075
+  ]
+ },
+ "bull": {
+  "g_forloeb": [
+   0.07,
+   0.09,
+   0.08,
+   0.07,
+   0.06,
+   0.05,
+   0.04,
+   0.035,
+   0.03,
+   0.03
+  ],
+  "margin_forloeb": [
+   0.09,
+   0.1,
+   0.11,
+   0.115,
+   0.12,
+   0.12,
+   0.12,
+   0.12,
+   0.12,
+   0.12
+  ]
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "adidas guidance 2026 (hævet 30. juli)",
+   "aar1": 0.095,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning +9 til +10 % i faste valutakurser (tidligere 'højt énciffet'); driftsresultat ca. 2,3 mia. EUR; tallet viser midten, målt i faste valutakurser"
+  },
+  {
+   "kilde": "Valutaeffekt",
+   "aar1": 0.06,
+   "aar2": null,
+   "type": "FAKTA + min beregning",
+   "kommentar": "i første halvår var væksten i EUR kun +10 % mod +14 % i faste kurser; jeg bruger ca. +6 % i EUR for hele 2026"
+  },
+  {
+   "kilde": "adidas Q2 2026",
+   "aar1": 0.14,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "omsætning 6,74 mia. EUR (+14 % i faste kurser), tøj +35 %, performance +39 %, sko kun +1 %; bruttomargin 52,5 %; driftsresultat 574 mio. (+5 %) trods 212 mio. ekstra markedsføring; VM-effekt"
+  },
+  {
+   "kilde": "HSBC (okt. 2026)",
+   "aar1": 0.06,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "organisk vækst i Q3 bremser til ca. 6 % fra 14 %; EBIT ca. 740 mio.; kursmål sænket fra 210 til 175 EUR"
+  },
+  {
+   "kilde": "UBS, Metzler, JPMorgan (okt. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytikere",
+   "kommentar": "UBS (mål 160 EUR): markedsafmatning og marginpres kan give store nedjusteringer af 2027-konsensus; Metzler og JPMorgan skærer EBIT-prognoser til 2028 med op til 9-10 %; Piper Sandler: fjerde år i træk med tocifret EPS-vækst"
+  },
+  {
+   "kilde": "adidas i Kina",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker (Piper)",
+   "kommentar": "vækst 10-15 % de seneste to år, ca. 15 % i H1 2026; tager andele, mens Nike svækkes"
+  }
+ ],
+ "vaekst_konklusion": "2026 er næsten afgjort: stærkt H1 og hævet guidance, men Q3 bremser og en del af VM-effekten er engangs. Jeg bruger +6 % i EUR (ca. +9,5 % i faste kurser, minus ca. 3-4 point valuta). For 2027 er kilderne uenige: adidas tager markedsandele (især i Kina), men flere banker venter nedjusteringer pga. afmatning og marginpres, og 2026 har et VM-sammenligningsgrundlag. Jeg holder væksten på +6 % og aftrapper, med marginen stigende fra ca. 8,7 % mod 10 %.",
+ "begrundelse": [
+  "FAKTA: 2025-omsætning 24,8 mia. EUR (+13 % i faste kurser). Første halvår 2026: 13,3 mia. EUR (+10 % rapporteret), bruttomargin 51,8 %, driftsresultat 1,28 mia. (+11 %), driftsmargin 9,6 %. Ledelsen har sagt, at mere af driftsresultatet i H2 falder i Q4.",
+  "SKØN (min beregning): Margin 8,7 % i 2026 (2,3 mia. driftsresultat på ca. 26,3 mia. EUR omsætning). Jeg har ikke fundet 2025-driftsresultatet, så stigningen i 2026 er ikke kontrolleret.",
+  "SKØN: Marginen stiger til ca. 10 % (selskabets ambition er en tocifret margin, fra hukommelsen). Bear 7,5 % (marginpres, rabatter, told), bull 12 % (mere prismagt og bedre mix).",
+  "FAKTA: Aktien ca. 141,8 EUR (5. okt. 2026), ca. -16 % i 2026; analytikernes mål 160-175 EUR (UBS, HSBC). Q3-tal kommer 29. oktober, så vurderingen kan ændre sig meget.",
+  "BEMÆRK: Risikofri rente for euro er sat til standard 3 %, da modellen kun henter live-rente for USD. Beta, WACC og skat beregnes af modellen. Multipler mod peers (bl.a. Nike) er ikke retvisende lige nu, fordi Nike har lav indtjening."
+ ],
+ "kilder": [
+  "World Footwear, adidas Q2 2026: https://www.worldfootwear.com/news/adidas-delivers-record-secondquarter-revenue/11684.html",
+  "Ecotextile, adidas hæver forventning (30. juli 2026): http://www.ecotextile.com/2026073064552/radar/adidas-lifts-outlook-on-world-cup-boom/",
+  "Retail Sector, adidas 2025-regnskab og 2026-guidance: https://www.retailsector.co.uk/688420-adidas-posts-record-e24-8bn-revenue-eyes-e2-3bn-profit-in-2026/",
+  "OptionFinance, analytikere på adidas (5. okt. 2026): https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-05-les-analystes-au-secours-dadidas-mais-sans-grand-effet.html",
+  "Der Aktionär, Nike og adidas/Puma (2. okt. 2026): https://www.deraktionaer.de/nachricht/aktien-im-fokus-2-nike-droht-13-jahres-tief-wegen-schwacher-geschaefte-555765.html"
+ ]
+}

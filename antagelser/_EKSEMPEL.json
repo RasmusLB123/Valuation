@@ -1,0 +1,29 @@
+{
+  "_forklaring": "Kopiér denne fil til antagelser/TICKER.json (fx antagelser/MU.json). Alle felter er valgfrie: det du udelader, beregner modellen selv. Procenter skrives som decimaltal (0.10 = 10 %). Felter der starter med _ ignoreres. Flere felter (rev0, margin_nu, g_forloeb, margin_forloeb, aktier, peers m.fl.) er beskrevet i README.md.",
+
+  "g1": 0.30,
+  "g2": 0.15,
+  "g_term": 0.025,
+  "margin_mal": 0.28,
+  "margin_aar": 5,
+  "beta": 1.4,
+  "rf": 0.043,
+  "erp": 0.05,
+  "kd": 0.05,
+  "skat": 0.15,
+  "wacc": null,
+  "s2c": 1.2,
+  "roic_term": 0.12,
+
+  "bear": { "g1": 0.10, "g2": 0.03, "margin_mal": 0.15 },
+  "bull": { "g1": 0.45, "g2": 0.25, "margin_mal": 0.35 },
+
+  "begrundelse": [
+    "Her skriver jeg, hvorfor antagelserne er sat, som de er (vises i rapporten).",
+    "Fx: Selskabet har selv vejledt om X i næste kvartal, og efterspørgslen drives af Y."
+  ],
+  "kilder": [
+    "Selskabets seneste årsrapport/10-K, afsnit om ledelsens kommentarer (link)",
+    "Seneste regnskabsmeddelelse med guidance (link)"
+  ]
+}

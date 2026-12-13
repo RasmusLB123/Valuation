@@ -1,0 +1,122 @@
+{
+ "_note": "Research 20. okt 2026 (Q3-rapport kommer 28. okt.; forhåndsmeddelelse 12. okt.). FAKTA har kilde; SKØN er mit bud. Ikke investeringsrådgivning.",
+ "model": "bank",
+ "peers": [
+  "DANSKE.CO",
+  "RILBA.CO",
+  "LASP.CO"
+ ],
+ "udlodning": 0.85,
+ "g_term": 0.02,
+ "roe_term": 0.095,
+ "roe_forloeb": [
+  0.115,
+  0.105,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.097,
+  0.095,
+  0.095,
+  0.095
+ ],
+ "bear": {
+  "roe_forloeb": [
+   0.11,
+   0.085,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.075
+  ],
+  "roe_term": 0.07
+ },
+ "bull": {
+  "roe_forloeb": [
+   0.12,
+   0.12,
+   0.115,
+   0.115,
+   0.11,
+   0.11,
+   0.108,
+   0.105,
+   0.105,
+   0.105
+  ],
+  "roe_term": 0.11
+ },
+ "vaekst_analyse": [
+  {
+   "kilde": "Jyske Banks guidance 2026 (hævet 12. okt.)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "overskud 4,7-5,2 mia. DKK, resultat pr. aktie 78-87 (før 4,3-5,1 mia. og 71-85); begrundet i høj kundeaktivitet og solid kreditkvalitet"
+  },
+  {
+   "kilde": "Jyske Bank 9M 2026 (forhåndstal)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA (ureviderede)",
+   "kommentar": "overskud 3.680 mio. mod 3.992 (-8 %); renteindtægter 6.586 mod 6.629 (flade); gebyrer 2.231 mod 2.073 (+8 %); værdireguleringer 701 mod 1.091; omkostninger 4.733 (uændret); nedskrivninger på udlån en indtægt på 10 mio."
+  },
+  {
+   "kilde": "Jyske Bank Q3 2026 alene (forhåndstal)",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA (ureviderede)",
+   "kommentar": "overskud 1.278 mio. (Q2: 1.353); renteindtægter 2.270; gebyrer 773; basisindtjening 1.721; tilbageførsel af nedskrivninger 50 mio."
+  },
+  {
+   "kilde": "Jyske Bank halvår 2026",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "resultat pr. aktie 39 i H1 (som sidste år), Q2 rekord på 22; basisindkomst -2 % pga. lavere kortsigtede renter, delvist opvejet af volumen og gebyrer; kernekapital 15,7 %, solvens 21,0 %; ekstra nedskrivningsbuffer 1,8 mia. pga. geopolitisk usikkerhed"
+  },
+  {
+   "kilde": "Kapitaludlodning",
+   "aar1": null,
+   "aar2": null,
+   "type": "FAKTA",
+   "kommentar": "aktietilbagekøb op til 3 mia. DKK fra 5. feb. 2026 til senest 29. jan. 2027 (2,13 mio. egne aktier pr. 5. okt.); renter på AT1-kapital ca. 198 mio. DKK for ni måneder"
+  },
+  {
+   "kilde": "DNB Carnegie (16. okt. 2026)",
+   "aar1": null,
+   "aar2": null,
+   "type": "analytiker",
+   "kommentar": "kursmål 1.190 DKK (anbefaling ikke oplyst på siden)"
+  },
+  {
+   "kilde": "Tradedesk.dk",
+   "aar1": null,
+   "aar2": null,
+   "type": "aggregator (uverificeret)",
+   "kommentar": "viser 0-5 % potentiale i kursmål plus ca. 2,5 % udbytte; metode og dato ikke oplyst"
+  }
+ ],
+ "vaekst_konklusion": "Banken er rentefølsom: indtjeningen er i år flad til let faldende på grund af lavere korte renter, men gebyrer og volumen vokser, og kreditkvaliteten er god (nedskrivninger er en indtægt). Ledelsen har hævet guidancen to gange i år. Jeg bruger en ROE på ca. 11,5 % i 2026, som aftager til 10 % fra 2028, fordi renten ikke ser ud til at stige og konkurrencen på bolig- og erhvervsudlån er hård. Analytikerne (DNB Carnegie) ligger højere end bear og tæt på base; de er enige om stabil indtjening, men uenige om, hvor meget lavere renter og eventuelle tab koster. Bear antager ROE ned mod 7,5 % (renteskift, tab); bull ca. 11-12 % (volumenvækst, gebyrer, kreditkvalitet).",
+ "begrundelse": [
+  "FAKTA: Nettoresultat 9M 3.680 mio.; egenkapital ifølge forhåndsmeddelelsen 47,2 mia., heraf AT1-kapital 4,9 mia. (jeg tolker det som at egenkapital til aktionærerne er ca. 42,3 mia.; dette er min regning, ikke bankens).",
+  "SKØN (min beregning): 2026-ROE ca. 11,5 % = guidance-midten 4,95 mia. / ca. 42,3 mia. egenkapital. Resultatet pr. aktie 82,5 svarer til ca. 60 mio. aktier; antallet falder med tilbagekøbet.",
+  "SKØN: Udlodning 85 % (udbytte + tilbagekøb); kernekapitalprocenten 15,7 % er høj, så banken har råderum, men jeg har ikke fundet udbyttepolitikken eller 2025-udbyttet.",
+  "SKØN: Egenkapitalomkostningen beregnes af modellen (rente 3 % + beta x 5 %); danske banker har typisk beta under 1, men det hentes fra Yahoo.",
+  "BEMÆRK: Q3-rapporten kommer 28. oktober 2026, og tallene her er forhåndstal, så kurs og værdi kan ændre sig meget.",
+  "BEMÆRK: Jeg har ikke fundet aktiekursen, 2025-resultat, bogført værdi pr. aktie eller peers' tal fra pålidelige kilder; modellen henter dem fra Yahoo. Tjek bogført værdi pr. aktie i rapporten mod bankens egen opgørelse.",
+  "BEMÆRK: Udlånsvækst, rentefølsomhed (effekt af 1 procentpoint) og MREL-krav er ikke undersøgt, da delårsrapporten ikke kunne læses fuldt.",
+  "BEMÆRK: Sydbank (SYDB.CO) er fjernet som peer, fordi Yahoo ikke længere har data på tickeren (fejl 404, 13. dec. 2026). Lån & Spar Bank (LASP.CO) er brugt i stedet: en dansk bank med P/B ca. 1,2 og P/E ca. 12 (Yahoo, 13. dec. 2026)."
+ ],
+ "kilder": [
+  "Jyske Bank, guidance hævet (12. okt. 2026): https://www.globenewswire.com/news-release/2026/10/12/3378718/0/en/earnings-per-share-outlook-for-2026-raised-to-dkk-78-87.html",
+  "Jyske Bank, halvårsrapport 2026: https://www.globenewswire.com/news-release/2026/08/19/3347398/0/en/interim-financial-report-h1-2026.html",
+  "DNB Carnegie kursmål (ad-hoc-news): https://www.ad-hoc-news.de/boerse/news/nebenwerte/dnb-carnegie-targets-jyske-bank-stock-at-dkk-1-190/70353261",
+  "Tradedesk.dk, kursmål: https://tradedesk.dk/stock/jysk.co"
+ ]
+}
