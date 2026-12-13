@@ -4,7 +4,7 @@ Programmet regner ud, hvad en aktie er værd, og sammenligner det med kursen på
 
 *English: A stock valuation tool in Python (FCFF-DCF, peer multiples, scenarios) built on free Yahoo Finance data, with checks that catch errors in that data before the model uses it. Code, reports and this README are in Danish.*
 
-![Excel-oversigten med 13 aktier](docs/oversigt.png)
+![Excel-oversigten med 13 aktier](docs/excel-oversigt.png)
 
 *Excel-arket efter en kørsel den 13. december 2026. Hver række er en aktie. Kolonnen Signal siger, om aktien ser billig (KØB), dyr (SÆLG) eller rimeligt prissat (HOLD) ud, og Samlet billede kobler det med kursens retning.*
 

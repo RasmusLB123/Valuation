@@ -22,6 +22,7 @@ from datetime import date
 
 from openpyxl import Workbook
 from openpyxl.chart import BarChart, Reference
+from openpyxl.chart.series import SeriesLabel
 from openpyxl.chart.shapes import GraphicalProperties
 from openpyxl.chart.text import RichText
 from openpyxl.drawing.line import LineProperties
@@ -155,11 +156,57 @@ MIDT = {"Valuta", "Signal", "Tillid", "Data-advarsler", "Alder", "Trend", "RSI (
         "Ramte signalet?"}
 
 
-def _just(h: str, fmt: str, wrap: bool = False) -> Alignment:
-    """Tekst til venstre, tal til højre (begge med lidt luft til kanten), korte koder i midten."""
+def _just(h: str, fmt: str, wrap: bool = False, filter_: bool = False) -> Alignment:
+    """Tekst til venstre, tal til højre (begge med lidt luft til kanten), korte koder i midten.
+
+    filter_=True er overskrifter med filterknap: højrestillet tekst rykkes så langt ind, at den
+    slutter før knappen i cellens højre side."""
     if h in MIDT:
         return Alignment(horizontal="center", vertical="center", wrap_text=wrap)
-    return Alignment(horizontal="left" if fmt == "@" else "right", vertical="center", indent=1, wrap_text=wrap)
+    hoejre = fmt != "@"
+    return Alignment(horizontal="right" if hoejre else "left", vertical="center",
+                     indent=3 if (hoejre and filter_) else 1, wrap_text=wrap)
+
+
+# sammensatte ord, der må deles med bindestreg i en overskrift
+DELING = {"Regnskabsvaluta": "Regnskabs-valuta", "Markedsværdi (mia.)": "Markeds-værdi (mia.)",
+          "Analysedato": "Analyse-dato"}
+FILTERKNAP = 4  # tegn, som filterknappen og lidt luft optager i en overskriftscelle
+
+
+def _overskrift(h: str, bredde: float, luft: int, max_linjer: int = 3) -> tuple[str, int]:
+    """Overskrift med faste linjeskift og længden af den længste linje.
+
+    Excel bryder selv tekst efter cellens bredde uden at tage højde for filterknappen. Her deles
+    overskriften i så få linjer som muligt (højst tre), hvor den længste linje plus 'luft' kan være
+    i 'bredde'. Kan ingen deling det, vælges den med den korteste længste linje."""
+    tekst = DELING.get(h, h)
+    if len(tekst) + luft <= bredde:
+        return tekst, len(tekst)
+    stykker = []  # (tekst, sluttede med bindestreg)
+    for ord_ in tekst.split(" "):
+        dele = ord_.split("-")
+        for i, d in enumerate(dele):
+            stykker.append((d + "-" if i < len(dele) - 1 else d))
+    n = len(stykker)
+    bedst = None
+    for maske in range(1 << max(n - 1, 0)):
+        if bin(maske).count("1") > max_linjer - 1:
+            continue
+        linjer, cur = [], stykker[0]
+        for i in range(1, n):
+            if maske >> (i - 1) & 1:
+                linjer.append(cur)
+                cur = stykker[i]
+            else:
+                cur += stykker[i] if cur.endswith("-") else " " + stykker[i]
+        linjer.append(cur)
+        laengst = max(len(x) for x in linjer)
+        passer = laengst + luft <= bredde
+        noegle = (not passer, len(linjer) if passer else laengst, laengst)
+        if bedst is None or noegle < bedst[0]:
+            bedst = (noegle, linjer)
+    return "\n".join(bedst[1]), max(len(x) for x in bedst[1])
 
 
 def _felt(ws, c1: int, c2: int, label: str, formula, color: str, bg: str, fmt: str | None = None,
@@ -343,13 +390,16 @@ def _bygg(records: list[dict], sti: str, hist: list | None = None, opf: dict | N
     ws.row_dimensions[BAND_ROW].height = 18
 
     for i, (g, h, _k, w, _fmt) in enumerate(KOLONNER, start=1):
-        c = ws.cell(row=HEADER_ROW, column=i, value=h)
+        luft = FILTERKNAP + (1 if h in MIDT else 0)  # centreret tekst skal have luft i begge sider
+        tekst, laengst = _overskrift(h, w, luft)
+        c = ws.cell(row=HEADER_ROW, column=i, value=tekst)
         c.font = _f(TEXT if g in (G1, GT) else MUTED, 9, bold=True)
         c.fill = _fill(PANEL2)
-        c.alignment = _just(h, _fmt, wrap=True)
+        c.alignment = _just(h, _fmt, wrap=True, filter_=True)
         c.border = Border(bottom=Side(style="medium", color=BLUE if g == G1 else GREEN if g == GT else LINE))
-        ws.column_dimensions[get_column_letter(i)].width = w
-    ws.row_dimensions[HEADER_ROW].height = 36
+        # bred nok til den længste linje plus filterknappen
+        ws.column_dimensions[get_column_letter(i)].width = max(w, laengst + luft)
+    ws.row_dimensions[HEADER_ROW].height = 44
 
     # ---- data ----
     A = "Antagelser!"
@@ -534,9 +584,10 @@ def _bygg(records: list[dict], sti: str, hist: list | None = None, opf: dict | N
         chart.title = None
         cats = Reference(ws, min_col=1, min_row=FIRST, max_row=last)
         for h, color in (("Nedside (bear)", RED), ("Potentiale", BLUE), ("Opside (bull)", GREEN)):
-            ref = Reference(ws, min_col=COL[h], min_row=HEADER_ROW, max_row=last)
-            chart.add_data(ref, titles_from_data=True)
+            ref = Reference(ws, min_col=COL[h], min_row=FIRST, max_row=last)
+            chart.add_data(ref, titles_from_data=False)
             s = chart.series[-1]
+            s.tx = SeriesLabel(v=h)
             s.graphicalProperties.solidFill = color
             s.graphicalProperties.line.solidFill = color
             s.invertIfNegative = False
